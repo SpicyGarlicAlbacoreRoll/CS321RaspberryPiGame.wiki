@@ -8,3 +8,6 @@ We are currently developing this project as a semester long project for an Opera
 
 ## Hardware
 **Raspberry Pi 2**
+
+## Documentation
+__[GameObjects and derived classes](https://github.com/SpicyGarlicAlbacoreRoll/CS321RaspberryPiGame/wiki/The-GameObject-Class)__
